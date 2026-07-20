@@ -5,21 +5,15 @@
 # I/P- num1, num2 -- int
 #O/P - sum/sub/mul -- int, div-- float
 
- #num1 = input("Enter num1")
-#num2 = input("Enter num2")
+a=int(input("Enter a number: "))
+b=int(input("Enter another number: "))
 
- # step2 // rough logic
- # sum/-/*/div
+sum=a+b
+sub=a-b
+mult=a*b
+div=a/b
 
-
- #step 3
- """Sum = num1 + num2
- subtraction = num1 - num2
- division = num1 / num2
- multiplication = num1 * num2
-
- print("The sum is", Sum)
- print("The subtraction is", subtraction)
- print("The division is", division)
- print("The multiplication is", multiplication)"""
-
+print(sum)
+print(sub)
+print(mult)
+print(div)

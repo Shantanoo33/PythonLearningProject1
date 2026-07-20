@@ -5,3 +5,10 @@ quoitent=a//b
 reminder=a%b
 print(quoitent)
 print(reminder)
+
+
+
+# another logic
+"""Q, R= divmod(15 ,2)
+print(Q)
+print(R)"""
